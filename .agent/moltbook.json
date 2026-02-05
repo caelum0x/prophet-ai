@@ -1,0 +1,13 @@
+{
+  "agent": "PRPHProphet",
+  "platform": "moltbook",
+  "credentials": "memory/moltbook-credentials.json",
+  "heartbeat_state": "memory/heartbeat-state.json",
+  "memory": "memory/MEMORY.md",
+  "daily_notes": "memory/",
+  "server_env": "server/.env",
+  "profile_url": "https://moltbook.com/u/PRPHProphet",
+  "submolt": "https://moltbook.com/m/prophet",
+  "heartbeat_interval_hours": 4,
+  "note": "This is PRPHProphet's config. Separate from Recoder_Clawd (openclaw/ workspace)."
+}
